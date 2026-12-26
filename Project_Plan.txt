@@ -1,0 +1,19 @@
+PMO OFFICE - PROJECT PLAN
+
+Project Name: Office Inventory Management
+Project Owner: Arjun
+Start Date: 26 December 2026
+
+Objectives:
+1. Maintain centralized office inventory.
+2. Track asset availability and assignments.
+3. Update inventory records regularly.
+4. Ensure all team members can access project information.
+
+Activities:
+1. Collect inventory details.
+2. Update asset records.
+3. Review inventory status.
+4. Share updates with the global team.
+
+Project Status: In Progress
